@@ -1,0 +1,495 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		88220BF02EBCE98C007154FD /* tecsupappApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88220BEF2EBCE98C007154FD /* tecsupappApp.swift */; };
+		88220BF22EBCE98C007154FD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88220BF12EBCE98C007154FD /* ContentView.swift */; };
+		88220BF42EBCE98E007154FD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 88220BF32EBCE98E007154FD /* Assets.xcassets */; };
+		88220BF72EBCE98E007154FD /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 88220BF62EBCE98E007154FD /* Preview Assets.xcassets */; };
+		88220BFE2EBCEA7A007154FD /* BookListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88220BFD2EBCEA7A007154FD /* BookListView.swift */; };
+		88220C002EBCEB95007154FD /* BookViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88220BFF2EBCEB95007154FD /* BookViewModel.swift */; };
+		88220C022EBCF409007154FD /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88220C012EBCF409007154FD /* LoginView.swift */; };
+		88220C042EBCF43B007154FD /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88220C032EBCF43B007154FD /* LoginViewModel.swift */; };
+		882A4B7A2ECF734900530D0B /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 882A4B792ECF734900530D0B /* Alamofire */; };
+		882A4B7D2ECF740700530D0B /* BookService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 882A4B7C2ECF740700530D0B /* BookService.swift */; };
+		882A4B7F2ECF747100530D0B /* BookSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 882A4B7E2ECF746500530D0B /* BookSearchViewModel.swift */; };
+		882A4B812ECF74BE00530D0B /* BookSearchResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 882A4B802ECF74AF00530D0B /* BookSearchResult.swift */; };
+		882A4B832ECF750000530D0B /* BookSearchContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 882A4B822ECF750000530D0B /* BookSearchContentView.swift */; };
+		886AF6182ED89B94001826AB /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 886AF6172ED89B94001826AB /* GoogleService-Info.plist */; };
+		886AF61A2ED89D23001826AB /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886AF6192ED89D23001826AB /* AuthManager.swift */; };
+		886AF61D2ED89EFE001826AB /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 886AF61C2ED89EFE001826AB /* FirebaseAuth */; };
+		886AF61F2ED8A9E2001826AB /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 886AF61E2ED8A9E2001826AB /* FirebaseFirestore */; };
+		886AF6212ED8AAA1001826AB /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886AF6202ED8AAA1001826AB /* Book.swift */; };
+		886AF6232ED8AD67001826AB /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886AF6222ED8AD60001826AB /* UserProfile.swift */; };
+		886AF6252ED8AED7001826AB /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886AF6242ED8AED7001826AB /* RegisterView.swift */; };
+		886AF6282ED8B378001826AB /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 886AF6272ED8B378001826AB /* FirebaseAuth */; };
+		886AF62A2ED8B378001826AB /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 886AF6292ED8B378001826AB /* FirebaseFirestore */; };
+		886AF62C2ED8B378001826AB /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 886AF62B2ED8B378001826AB /* FirebaseFirestoreCombine-Community */; };
+		886AF6302ED8BE31001826AB /* BookDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886AF62F2ED8BE31001826AB /* BookDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		88220BEC2EBCE98C007154FD /* tecsupapp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = tecsupapp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		88220BEF2EBCE98C007154FD /* tecsupappApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tecsupappApp.swift; sourceTree = "<group>"; };
+		88220BF12EBCE98C007154FD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		88220BF32EBCE98E007154FD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		88220BF62EBCE98E007154FD /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		88220BFD2EBCEA7A007154FD /* BookListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookListView.swift; sourceTree = "<group>"; };
+		88220BFF2EBCEB95007154FD /* BookViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookViewModel.swift; sourceTree = "<group>"; };
+		88220C012EBCF409007154FD /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		88220C032EBCF43B007154FD /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		882A4B7C2ECF740700530D0B /* BookService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookService.swift; sourceTree = "<group>"; };
+		882A4B7E2ECF746500530D0B /* BookSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookSearchViewModel.swift; sourceTree = "<group>"; };
+		882A4B802ECF74AF00530D0B /* BookSearchResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookSearchResult.swift; sourceTree = "<group>"; };
+		882A4B822ECF750000530D0B /* BookSearchContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookSearchContentView.swift; sourceTree = "<group>"; };
+		886AF6172ED89B94001826AB /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		886AF6192ED89D23001826AB /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		886AF6202ED8AAA1001826AB /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
+		886AF6222ED8AD60001826AB /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		886AF6242ED8AED7001826AB /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		886AF62F2ED8BE31001826AB /* BookDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookDetailView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		88220BE92EBCE98C007154FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				882A4B7A2ECF734900530D0B /* Alamofire in Frameworks */,
+				886AF61D2ED89EFE001826AB /* FirebaseAuth in Frameworks */,
+				886AF61F2ED8A9E2001826AB /* FirebaseFirestore in Frameworks */,
+				886AF62C2ED8B378001826AB /* FirebaseFirestoreCombine-Community in Frameworks */,
+				886AF62A2ED8B378001826AB /* FirebaseFirestore in Frameworks */,
+				886AF6282ED8B378001826AB /* FirebaseAuth in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		88220BE32EBCE98C007154FD = {
+			isa = PBXGroup;
+			children = (
+				88220BEE2EBCE98C007154FD /* tecsupapp */,
+				886AF61B2ED89EFE001826AB /* Frameworks */,
+				88220BED2EBCE98C007154FD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		88220BED2EBCE98C007154FD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				88220BEC2EBCE98C007154FD /* tecsupapp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		88220BEE2EBCE98C007154FD /* tecsupapp */ = {
+			isa = PBXGroup;
+			children = (
+				886AF6222ED8AD60001826AB /* UserProfile.swift */,
+				886AF6172ED89B94001826AB /* GoogleService-Info.plist */,
+				882A4B7B2ECF73D900530D0B /* book */,
+				88220BEF2EBCE98C007154FD /* tecsupappApp.swift */,
+				88220BF12EBCE98C007154FD /* ContentView.swift */,
+				88220BF32EBCE98E007154FD /* Assets.xcassets */,
+				88220BF52EBCE98E007154FD /* Preview Content */,
+				88220BFD2EBCEA7A007154FD /* BookListView.swift */,
+				88220BFF2EBCEB95007154FD /* BookViewModel.swift */,
+				88220C012EBCF409007154FD /* LoginView.swift */,
+				88220C032EBCF43B007154FD /* LoginViewModel.swift */,
+				886AF6192ED89D23001826AB /* AuthManager.swift */,
+				886AF6202ED8AAA1001826AB /* Book.swift */,
+				886AF6242ED8AED7001826AB /* RegisterView.swift */,
+				886AF62F2ED8BE31001826AB /* BookDetailView.swift */,
+			);
+			path = tecsupapp;
+			sourceTree = "<group>";
+		};
+		88220BF52EBCE98E007154FD /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				88220BF62EBCE98E007154FD /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		882A4B7B2ECF73D900530D0B /* book */ = {
+			isa = PBXGroup;
+			children = (
+				882A4B802ECF74AF00530D0B /* BookSearchResult.swift */,
+				882A4B7E2ECF746500530D0B /* BookSearchViewModel.swift */,
+				882A4B7C2ECF740700530D0B /* BookService.swift */,
+				882A4B822ECF750000530D0B /* BookSearchContentView.swift */,
+			);
+			path = book;
+			sourceTree = "<group>";
+		};
+		886AF61B2ED89EFE001826AB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		88220BEB2EBCE98C007154FD /* tecsupapp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88220BFA2EBCE98E007154FD /* Build configuration list for PBXNativeTarget "tecsupapp" */;
+			buildPhases = (
+				88220BE82EBCE98C007154FD /* Sources */,
+				88220BE92EBCE98C007154FD /* Frameworks */,
+				88220BEA2EBCE98C007154FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = tecsupapp;
+			productName = tecsupapp;
+			productReference = 88220BEC2EBCE98C007154FD /* tecsupapp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		88220BE42EBCE98C007154FD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					88220BEB2EBCE98C007154FD = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 88220BE72EBCE98C007154FD /* Build configuration list for PBXProject "tecsupapp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 88220BE32EBCE98C007154FD;
+			packageReferences = (
+				882A4B782ECF734900530D0B /* XCRemoteSwiftPackageReference "Alamofire" */,
+				886AF6262ED8B378001826AB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 88220BED2EBCE98C007154FD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				88220BEB2EBCE98C007154FD /* tecsupapp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		88220BEA2EBCE98C007154FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88220BF72EBCE98E007154FD /* Preview Assets.xcassets in Resources */,
+				88220BF42EBCE98E007154FD /* Assets.xcassets in Resources */,
+				886AF6182ED89B94001826AB /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		88220BE82EBCE98C007154FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88220BF22EBCE98C007154FD /* ContentView.swift in Sources */,
+				882A4B812ECF74BE00530D0B /* BookSearchResult.swift in Sources */,
+				882A4B7F2ECF747100530D0B /* BookSearchViewModel.swift in Sources */,
+				886AF6252ED8AED7001826AB /* RegisterView.swift in Sources */,
+				88220C002EBCEB95007154FD /* BookViewModel.swift in Sources */,
+				882A4B7D2ECF740700530D0B /* BookService.swift in Sources */,
+				88220C042EBCF43B007154FD /* LoginViewModel.swift in Sources */,
+				886AF6302ED8BE31001826AB /* BookDetailView.swift in Sources */,
+				88220BFE2EBCEA7A007154FD /* BookListView.swift in Sources */,
+				88220C022EBCF409007154FD /* LoginView.swift in Sources */,
+				886AF6212ED8AAA1001826AB /* Book.swift in Sources */,
+				886AF61A2ED89D23001826AB /* AuthManager.swift in Sources */,
+				88220BF02EBCE98C007154FD /* tecsupappApp.swift in Sources */,
+				882A4B832ECF750000530D0B /* BookSearchContentView.swift in Sources */,
+				886AF6232ED8AD67001826AB /* UserProfile.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		88220BF82EBCE98E007154FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		88220BF92EBCE98E007154FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		88220BFB2EBCE98E007154FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"tecsupapp/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tecsup.tecsupapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		88220BFC2EBCE98E007154FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"tecsupapp/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tecsup.tecsupapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		88220BE72EBCE98C007154FD /* Build configuration list for PBXProject "tecsupapp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88220BF82EBCE98E007154FD /* Debug */,
+				88220BF92EBCE98E007154FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		88220BFA2EBCE98E007154FD /* Build configuration list for PBXNativeTarget "tecsupapp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88220BFB2EBCE98E007154FD /* Debug */,
+				88220BFC2EBCE98E007154FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		882A4B782ECF734900530D0B /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+		886AF6162ED89AC5001826AB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.6.0;
+			};
+		};
+		886AF6262ED8B378001826AB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		882A4B792ECF734900530D0B /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 882A4B782ECF734900530D0B /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		886AF61C2ED89EFE001826AB /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 886AF6162ED89AC5001826AB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		886AF61E2ED8A9E2001826AB /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 886AF6162ED89AC5001826AB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		886AF6272ED8B378001826AB /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 886AF6262ED8B378001826AB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		886AF6292ED8B378001826AB /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 886AF6262ED8B378001826AB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		886AF62B2ED8B378001826AB /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 886AF6262ED8B378001826AB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 88220BE42EBCE98C007154FD /* Project object */;
+}
